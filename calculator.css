@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* background: #EEEEEE; */
+    background-color: #ffffe0;
+    font-family: 'poppins', sans-serif;
+    position: fixed;
+}
+
+
+.container {
+    padding: 25px;
+    width: 520px;
+    border-radius: 18px;
+    /* background: #393939; */
+    background-color: #00ab66;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+    box-shadow: 25px 25px 10px rgba(0, 0, 0, 0.2);
+    align-items: center;
+    justify-content: center;
+    margin-left: 40rem;
+    margin-top: 8rem;
+
+}
+.container .title {
+    text-align: center;
+    font-size: 35px;
+    color: #ffffe0;
+}
+
+.container .result-box {
+    height: 80px;
+    margin-top: 5px;
+    /* align-items: center; */
+}
+
+.container .result-box input {
+    /* all: unset; */
+    height: 60px;
+    width: 100%;
+    /* color: white; */
+    color: #004830;
+    font-size: 35px;
+    /* float: right; */
+    margin-top: 20px;
+    text-align: right;
+    font-weight: 600;
+    border-radius: 15px;
+    border: none;
+}
+
+.container .btns-box {
+    margin-top: 15px;
+    border-top: .5px solid white;
+    padding: -3px;
+}
+.for_btns{
+    padding-left: 20px;
+}
+
+.container .btns-box button {
+    all: unset;
+    height: 60px;
+    width: 60px;
+    /* background: #272727; */
+    background-color: #004830;
+    border-radius: 3px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    float: left;
+    margin-left: 12px;
+    margin-top: 15px;
+    position: relative;
+    left: -5px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.container .btns-box .eval-btn {
+    background: #ffffe0;
+    color: green;
+}
+
+.container .btns-box .color-btn {
+    /* color: #E50027; */
+    color: #ace1af;
+}
+
+
+.container .btns-box .xyz{
+    background: #ffffe0;
+        color: green;
+}
+.circle1{
+    background-color: #004830e3;
+    width: 270px;
+    height: 270px;
+    border-radius: 100%;
+    transform: translate(calc(-30% ), calc(-30% ));
+}
+.circle2 {
+    background-color: #00483090;
+    width: 270px;
+    height: 270px;
+    
+    border-radius: 100%;
+    transform: translate(calc(-50%), calc(-70%));
+}
+.circle5 {
+    background-color: #00483048;
+    width: 270px;
+    height: 270px;
+    border-radius: 100%;
+    position: absolute;
+    transform: translate(calc(530%), calc( 0% ));
+}
+.circle4 {
+    background-color: #00483048;
+    width: 270px;
+    height: 270px;
+    border-radius: 100%;
+    transform: translate(calc(500%), calc(30%));
+    position: absolute;
+    justify-content: end;
+}
+
